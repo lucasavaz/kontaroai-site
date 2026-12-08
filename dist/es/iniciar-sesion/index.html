@@ -675,7 +675,7 @@ body[data-page="about"] #start .cta h2{font-size:clamp(30px,4.4vw,52px)}
       <ol class="auth-steps" id="auSteps" hidden="">
         <li><b data-i18n="au.st1">Crea tu cuenta</b><span data-i18n="au.st1d">Nombre, empresa y correo.</span></li>
         <li><b data-i18n="au.st2">Confirma tu correo</b><span data-i18n="au.st2d">Te enviamos un enlace de confirmación.</span></li>
-        <li><b data-i18n="au.st3">Conecta tu WhatsApp</b><span data-i18n="au.st3d">Entra con Facebook y elige el número.</span></li>
+        <li><b data-i18n="au.st3">Conecta tu WhatsApp</b><span data-i18n="au.st3d">Entra con Facebook, elige el número y agrega una tarjeta para las tarifas de Meta.</span></li>
       </ol>
       <div class="auth-plan" id="auPlan" hidden="">
         <span class="k" data-i18n="au.plan">Plan elegido</span>
@@ -1016,7 +1016,7 @@ curl https://api.kontaro.ai/v1/messages \
       </article>
       <article class="bcard">
         <span class="bnum">2</span><h3 data-i18n="bl.c2h">Tarifas de WhatsApp</h3><p class="who" data-i18n="bl.c2w">Las cobra Meta</p>
-        <ul><li data-i18n="bl.c2a">Meta cobra por mensaje entregado, según el tipo de mensaje y el país de quien lo recibe.</li><li data-i18n="bl.c2b">Los mensajes que tus clientes te envían siempre son gratis.</li><li data-i18n="bl.c2c">Tarifa oficial, sin margen de Kontaro. Según cómo esté conectado tu número, pagas directo a Meta o el valor aparece en tu factura, al costo.</li></ul>
+        <ul><li data-i18n="bl.c2a">Meta cobra por mensaje entregado, según el tipo de mensaje y el país de quien lo recibe.</li><li data-i18n="bl.c2b">Los mensajes que tus clientes te envían siempre son gratis.</li><li data-i18n="bl.c2c">Tarifa oficial, sin margen de Kontaro. Agregas una tarjeta en tu propia cuenta de WhatsApp y Meta te cobra directamente.</li></ul>
       </article>
       <article class="bcard">
         <span class="bnum">3</span><h3 data-i18n="bl.c3h">Inteligencia artificial</h3><p class="who" data-i18n="bl.c3w">Sin cobro por token</p>
@@ -1815,7 +1815,7 @@ Object.assign(I18N.pt,{
  "bl.c1h":"Plano Kontaro","bl.c1w":"Pago ao Kontaro",
  "bl.c1a":"Preço fixo por mês, com usuários, recursos e conversas com IA incluídos.","bl.c1b":"Sem taxa de instalação e sem fidelidade. Cancele quando quiser.","bl.c1c":"Impostos locais podem ser aplicados conforme o seu país e a forma de pagamento.",
  "bl.c2h":"Tarifas do WhatsApp","bl.c2w":"Cobradas pela Meta",
- "bl.c2a":"A Meta cobra por mensagem entregue, conforme o tipo de mensagem e o país de quem recebe.","bl.c2b":"As mensagens que seus clientes enviam para você são sempre grátis.","bl.c2c":"Valor da tabela oficial, sem margem do Kontaro. Conforme a forma de conexão do seu número, você paga direto à Meta ou o valor vem na sua fatura, pelo custo.",
+ "bl.c2a":"A Meta cobra por mensagem entregue, conforme o tipo de mensagem e o país de quem recebe.","bl.c2b":"As mensagens que seus clientes enviam para você são sempre grátis.","bl.c2c":"Valor da tabela oficial, sem margem do Kontaro. Você cadastra um cartão na sua própria conta do WhatsApp e a Meta cobra direto de você.",
  "bl.c3h":"Inteligência artificial","bl.c3w":"Sem cobrança por token",
  "bl.c3a":"Você não paga tokens nem precisa de conta na OpenAI, Anthropic ou Google: o custo da IA já está no plano.","bl.c3b":"Contamos conversas, não palavras: cada cliente atendido pela IA em 24 horas conta uma vez, não importa quantas mensagens troquem.","bl.c3c":"Chegou ao limite? A IA pausa e as conversas vão para a sua equipe. Pacotes extras (1.000 conversas por R$ 99) só se você quiser.",
  "bl.c4h":"Sem surpresas","bl.c4w":"Nosso compromisso",
@@ -1845,7 +1845,7 @@ Object.assign(I18N.en,{
  "bl.c1h":"Kontaro plan","bl.c1w":"Paid to Kontaro",
  "bl.c1a":"A fixed monthly price including users, features and AI conversations.","bl.c1b":"No setup fee and no contract. Cancel anytime.","bl.c1c":"Local taxes may apply depending on your country and payment method.",
  "bl.c2h":"WhatsApp fees","bl.c2w":"Charged by Meta",
- "bl.c2a":"Meta charges per delivered message, based on the message type and the recipient's country.","bl.c2b":"Messages your customers send you are always free.","bl.c2c":"Meta's official rates with no Kontaro markup. Depending on how your number is connected, you pay Meta directly or it appears on your invoice at cost.",
+ "bl.c2a":"Meta charges per delivered message, based on the message type and the recipient's country.","bl.c2b":"Messages your customers send you are always free.","bl.c2c":"Meta's official rates with no Kontaro markup. You add a card to your own WhatsApp account and Meta bills you directly.",
  "bl.c3h":"Artificial intelligence","bl.c3w":"No per-token billing",
  "bl.c3a":"You don't pay for tokens or need an OpenAI, Anthropic or Google account: AI costs are included in your plan.","bl.c3b":"We count conversations, not words: each customer the AI helps within 24 hours counts once, however many messages you exchange.","bl.c3c":"Reached your limit? The AI pauses and chats go to your team. Extra packs (1,000 conversations for US$25) only if you want them.",
  "bl.c4h":"No surprises","bl.c4w":"Our promise",
@@ -1875,7 +1875,7 @@ Object.assign(I18N.es,{
  "bl.c1h":"Plan Kontaro","bl.c1w":"Se paga a Kontaro",
  "bl.c1a":"Precio fijo mensual con usuarios, funciones y conversaciones con IA incluidas.","bl.c1b":"Sin costo de instalación y sin permanencia. Cancela cuando quieras.","bl.c1c":"Pueden aplicarse impuestos locales según tu país y tu medio de pago.",
  "bl.c2h":"Tarifas de WhatsApp","bl.c2w":"Las cobra Meta",
- "bl.c2a":"Meta cobra por mensaje entregado, según el tipo de mensaje y el país de quien lo recibe.","bl.c2b":"Los mensajes que tus clientes te envían siempre son gratis.","bl.c2c":"Tarifa oficial, sin margen de Kontaro. Según cómo esté conectado tu número, pagas directo a Meta o el valor aparece en tu factura, al costo.",
+ "bl.c2a":"Meta cobra por mensaje entregado, según el tipo de mensaje y el país de quien lo recibe.","bl.c2b":"Los mensajes que tus clientes te envían siempre son gratis.","bl.c2c":"Tarifa oficial, sin margen de Kontaro. Agregas una tarjeta en tu propia cuenta de WhatsApp y Meta te cobra directamente.",
  "bl.c3h":"Inteligencia artificial","bl.c3w":"Sin cobro por token",
  "bl.c3a":"No pagas tokens ni necesitas cuenta en OpenAI, Anthropic o Google: el costo de la IA ya está en el plan.","bl.c3b":"Contamos conversaciones, no palabras: cada cliente que atiende la IA en 24 horas cuenta una vez, sin importar cuántos mensajes intercambien.","bl.c3c":"¿Llegaste al límite? La IA se pausa y las conversaciones pasan a tu equipo. Paquetes extra (1.000 conversaciones por US$25) solo si quieres.",
  "bl.c4h":"Sin sorpresas","bl.c4w":"Nuestro compromiso",
@@ -2002,7 +2002,7 @@ Object.assign(I18N.pt,{
  "faq.all":"Ver todas as perguntas","faq.search":"Buscar uma dúvida…","faq.none":"Nenhuma pergunta encontrada. Escreva para talk@kontaro.ai.",
  "fc.start":"Primeiros passos","fc.price":"Preços e cobrança","fc.ai":"Inteligência artificial","fc.wa":"WhatsApp e Meta","fc.feat":"Recursos e integrações","fc.data":"Dados e segurança",
  "au.su.e":"14 dias grátis · sem cartão","au.su.h":"Crie sua conta Kontaro","au.su.p":"Em poucos minutos sua IA está pronta para atender no WhatsApp.",
- "au.st1":"Crie sua conta","au.st1d":"Nome, empresa e e-mail.","au.st2":"Confirme seu e-mail","au.st2d":"Enviamos um link de confirmação.","au.st3":"Conecte seu WhatsApp","au.st3d":"Entre com o Facebook e escolha o número.",
+ "au.st1":"Crie sua conta","au.st1d":"Nome, empresa e e-mail.","au.st2":"Confirme seu e-mail","au.st2d":"Enviamos um link de confirmação.","au.st3":"Conecte seu WhatsApp","au.st3d":"Entre com o Facebook, escolha o número e cadastre um cartão para as tarifas da Meta.",
  "au.plan":"Plano escolhido","au.planNote":"No teste você usa os recursos do Crescimento. O plano só é escolhido no fim dos 14 dias.",
  "au.li.e":"Bem-vindo de volta","au.li.h":"Entre no Kontaro","au.li.p":"Acesse sua caixa de entrada, campanhas e a IA do seu negócio.",
  "au.name":"Seu nome","au.company":"Nome da empresa","au.email":"E-mail","au.pass":"Senha","au.passHint":"Mínimo de 12 caracteres","au.show":"Mostrar",
@@ -2026,7 +2026,7 @@ Object.assign(I18N.en,{
  "faq.all":"See all questions","faq.search":"Search a question…","faq.none":"No questions found. Email talk@kontaro.ai.",
  "fc.start":"Getting started","fc.price":"Pricing and billing","fc.ai":"Artificial intelligence","fc.wa":"WhatsApp and Meta","fc.feat":"Features and integrations","fc.data":"Data and security",
  "au.su.e":"14 days free · no card","au.su.h":"Create your Kontaro account","au.su.p":"In a few minutes, your AI is ready to answer customers on WhatsApp.",
- "au.st1":"Create your account","au.st1d":"Name, company and email.","au.st2":"Confirm your email","au.st2d":"We send you a confirmation link.","au.st3":"Connect your WhatsApp","au.st3d":"Log in with Facebook and pick your number.",
+ "au.st1":"Create your account","au.st1d":"Name, company and email.","au.st2":"Confirm your email","au.st2d":"We send you a confirmation link.","au.st3":"Connect your WhatsApp","au.st3d":"Log in with Facebook, pick your number and add a card for Meta's fees.",
  "au.plan":"Selected plan","au.planNote":"During the trial you get Growth features. You only choose a plan at the end of the 14 days.",
  "au.li.e":"Welcome back","au.li.h":"Log in to Kontaro","au.li.p":"Get to your inbox, campaigns and your business AI.",
  "au.name":"Your name","au.company":"Company name","au.email":"Email","au.pass":"Password","au.passHint":"At least 12 characters","au.show":"Show",
@@ -2050,7 +2050,7 @@ Object.assign(I18N.es,{
  "faq.all":"Ver todas las preguntas","faq.search":"Buscar una pregunta…","faq.none":"No encontramos preguntas. Escribe a talk@kontaro.ai.",
  "fc.start":"Primeros pasos","fc.price":"Precios y cobro","fc.ai":"Inteligencia artificial","fc.wa":"WhatsApp y Meta","fc.feat":"Funciones e integraciones","fc.data":"Datos y seguridad",
  "au.su.e":"14 días gratis · sin tarjeta","au.su.h":"Crea tu cuenta Kontaro","au.su.p":"En pocos minutos tu IA está lista para atender en WhatsApp.",
- "au.st1":"Crea tu cuenta","au.st1d":"Nombre, empresa y correo.","au.st2":"Confirma tu correo","au.st2d":"Te enviamos un enlace de confirmación.","au.st3":"Conecta tu WhatsApp","au.st3d":"Entra con Facebook y elige el número.",
+ "au.st1":"Crea tu cuenta","au.st1d":"Nombre, empresa y correo.","au.st2":"Confirma tu correo","au.st2d":"Te enviamos un enlace de confirmación.","au.st3":"Conecta tu WhatsApp","au.st3d":"Entra con Facebook, elige el número y agrega una tarjeta para las tarifas de Meta.",
  "au.plan":"Plan elegido","au.planNote":"Durante la prueba usas las funciones de Crecimiento. Eliges el plan al final de los 14 días.",
  "au.li.e":"Bienvenido de nuevo","au.li.h":"Inicia sesión en Kontaro","au.li.p":"Accede a tu bandeja, tus campañas y la IA de tu negocio.",
  "au.name":"Tu nombre","au.company":"Nombre de la empresa","au.email":"Correo","au.pass":"Contraseña","au.passHint":"Mínimo 12 caracteres","au.show":"Mostrar",

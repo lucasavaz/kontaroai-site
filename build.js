@@ -79,6 +79,7 @@ function head(L,pg){
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="facebook-domain-verification" content="m0wqwpbv633v6gvzkbczxs10wkvk7f">
 <title>${esc(M.title)}</title>
 <meta name="description" content="${esc(M.desc)}">
 <meta name="robots" content="${NOINDEX.includes(pg.id)?'noindex, follow':ROBOTS_INDEX}">
